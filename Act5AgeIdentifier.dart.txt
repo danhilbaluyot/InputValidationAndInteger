@@ -1,0 +1,18 @@
+
+import 'dart:io';
+
+void main(){
+
+stdout.write('Enter first number: ');
+int? number = int.parse(stdin.readLineSync()!);
+
+  if(number >= 18){
+    print("Adult");
+  }
+  else{
+    (number);
+    print("Minor");
+  }
+
+
+}
